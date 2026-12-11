@@ -1,46 +1,74 @@
 <div align="center">
 
-# Rachel Ang Dong Jin
+# hi, i'm Rachel 🫍
 
-### IT student building useful software with curiosity and care
+**IT diploma student at Taylor's College, Malaysia. i build small, useful things, and sometimes an orca that swims across your screen.**
 
-I love tech and the sea 🌊🫍
-
-[GitHub](https://github.com/unihemisphericorca) · [Portfolio](https://github.com/unihemisphericorca/portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-say_hi-0b4a5e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diangelorachel)
+[![Gmail](https://img.shields.io/badge/Gmail-diangelorachel@gmail.com-ffbe98?style=for-the-badge&logo=gmail&logoColor=black)](mailto:diangelorachel@gmail.com)
 
 </div>
 
-## What I’m building
+---
 
-I enjoy turning practical ideas into small, focused products—especially desktop tools, offline-first apps, web experiences, and AI-assisted workflows.
+### 🌊 about me
 
-## Featured projects
+- the username: orcas sleep with one half of their brain at a time. unihemispheric. so yeah
+- honestly i just like making things people actually use, and sometimes things that are just fun
+- really into AI agents and cybersecurity right now
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [orca-desktop-pet](https://github.com/unihemisphericorca/orca-desktop-pet) | A little glass orca that swims across your desktop | JavaScript · Electron · Three.js |
-| [simpan-demo](https://github.com/unihemisphericorca/simpan-demo) | Offline-first receipt-to-pantry tracking with shelf-life reminders | JavaScript |
-| [hermes-agent](https://github.com/unihemisphericorca/hermes-agent) | A personal AI agent for CLI, messaging, TUI, and desktop workflows | Python |
-| [GroceryTracker](https://github.com/unihemisphericorca/GroceryTracker) | Grocery inventory with expiry tracking and smart suggestions | SwiftUI · SwiftData |
-| [cinewave](https://github.com/unihemisphericorca/cinewave) | A responsive movie ticket booking website | PHP |
+### 🗺️ how i got here
 
-## Technical toolkit
+**C** → my first language. a clinic management system with two friends, all command line<br>
+**Java** → a bank management system, also CLI<br>
+**HTML & CSS** → my first real website, [my portfolio](https://github.com/unihemisphericorca/portfolio)<br>
+**Swift** → iOS apps, more storyboard drag and drop than code<br>
+**now** → my own research on AI agents, plus TryHackMe, Hack The Box and other free cybersecurity sites
 
-`JavaScript` · `Python` · `PHP` · `Swift` · `Java` · `C/C++` · `HTML` · `CSS`
+---
 
-## Currently learning
+### 🫍 things i've made
 
-- Building reliable, human-friendly applications
-- SwiftUI and data-driven app design
-- AI agents, automation, and developer tooling
-- Better product thinking through hands-on projects
+#### [orca-desktop-pet](https://github.com/unihemisphericorca/orca-desktop-pet)
+a 3D orca that swims across your desktop on a transparent, click-through window.
+- chat with her through a local agent running in Docker
+- focus timer, plus a nudge every 45 minutes to take a break
+- follows your cursor, has skins (glass, hologram, ascii, skeleton) and a whole bunch of orca moves
+- optional Spotify control and voice that runs offline on your Mac
+- only remembers the facts you approve
 
-## Let’s connect
+`JavaScript` `Electron` `Three.js` `GLSL`
 
-I’m open to thoughtful teams, ambitious products, and useful engineering work.
+#### [security-pulse](https://github.com/unihemisphericorca/security-pulse)
+security news that also explains what the news actually means.
+- pulls from 8 sources and rebuilds every 3 hours with GitHub Actions
+- flags vulns that are being actively exploited (CISA KEV) and shows EPSS scores
+- a Learn page for people new to security, fully static, no backend
+
+`JavaScript` `Node` `GitHub Actions` `GitHub Pages`
+
+---
+
+### 🧰 toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,py,swift,c,java,php,html,css,electron,threejs,nodejs,githubactions,linux,git&perline=14" alt="JavaScript, Python, Swift, C, Java, PHP, HTML, CSS, Electron, Three.js, Node.js, GitHub Actions, Linux, Git" />
+</p>
+
+**learning right now:** fucking around and finding out.
+
+### ⚽ off the clock
+
+life is not just all about coding. orcas and all animals (except frogs, insects and leeches, urgh), futsal, football, yoga, pilates, running. work hard, play hard.
+
+*you only live once, so go for it.*
+
+---
 
 <div align="center">
 
-[![GitHub activity](https://github-readme-activity-graph.vercel.app/graph?username=unihemisphericorca&theme=github-compact&hide_border=true)](https://github.com/unihemisphericorca)
+**into tech events, challenges, AI agents or security? come say hi, or just talk orcas with me 🫍**
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=unihemisphericorca&theme=github-compact&hide_border=true)](https://github.com/unihemisphericorca)
 
 </div>
